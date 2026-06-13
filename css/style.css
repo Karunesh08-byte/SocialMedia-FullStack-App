@@ -1,0 +1,317 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #fafafa; /* Insta background color */
+    color: #262626;
+}
+
+/* Navbar */
+.navbar {
+    background: white;
+    border-bottom: 1px solid #dbdbdb;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 10px 20px;
+}
+
+.nav-container {
+    max-width: 470px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: "Brush Script MT", cursive;
+    font-size: 26px;
+    font-weight: normal;
+}
+
+.new-post-icon svg {
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+}
+.new-post-icon { background: none; border: none; }
+
+/* Feed Container */
+.feed-container {
+    max-width: 470px;
+    margin: 20px auto;
+}
+
+/* Single Post */
+.post {
+    background: white;
+    border: 1px solid #dbdbdb;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* Insta Gradient Profile Ring */
+.profile-pic {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    padding: 2px;
+    margin-right: 10px;
+}
+
+.profile-pic-inner {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: 2px solid white;
+    background: #ccc;
+}
+
+.post-img {
+    width: 100%;
+    object-fit: cover;
+    max-height: 580px;
+    border-top: 1px solid #efefef;
+    border-bottom: 1px solid #efefef;
+}
+
+/* Action Buttons (Heart, Comment, etc) */
+.post-actions {
+    padding: 10px 15px;
+    display: flex;
+    gap: 15px;
+}
+
+.action-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.action-btn svg {
+    width: 24px;
+    height: 24px;
+    transition: transform 0.1s;
+}
+.action-btn:active svg { transform: scale(1.2); }
+
+/* Likes & Captions */
+.likes-count {
+    padding: 0 15px;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.caption-container {
+    padding: 0 15px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.caption-user {
+    font-weight: 600;
+    margin-right: 5px;
+}
+
+.timestamp {
+    padding: 0 15px;
+    font-size: 11px;
+    color: #8e8e8e;
+    margin-top: 6px;
+    text-transform: uppercase;
+}
+
+/* Modern Upload Modal */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.6);
+    z-index: 200;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 12px;
+    overflow: hidden;
+    animation: popup 0.3s ease;
+}
+
+@keyframes popup {
+    0% { transform: scale(0.9); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+.modal-header {
+    border-bottom: 1px solid #dbdbdb;
+    padding: 12px 15px;
+    text-align: center;
+    font-weight: 600;
+    position: relative;
+}
+
+.close-btn {
+    position: absolute;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.modal-body { padding: 20px; }
+.modal-input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #dbdbdb;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    font-family: inherit;
+}
+.modal-btn {
+    width: 100%;
+    padding: 12px;
+    background: #0095f6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.modal-btn:hover { background: #0077c5; }
+/* Delete Button */
+.delete-btn {
+    margin-left: auto; /* Pushes the button to the far right */
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #ed4956; /* Insta red */
+    padding: 5px;
+}
+
+.delete-btn svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* Comments Section */
+.comments-container {
+    padding: 0 15px;
+    margin-top: 5px;
+}
+
+.comment-line {
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.comment-user {
+    font-weight: 600;
+    margin-right: 5px;
+}
+
+/* Add Comment Form */
+.add-comment-form {
+    display: flex;
+    padding: 10px 15px;
+    border-top: 1px solid #efefef;
+    margin-top: 10px;
+}
+
+.comment-input {
+    flex-grow: 1;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    background: transparent;
+}
+
+.comment-submit {
+    background: none;
+    border: none;
+    color: #0095f6;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.comment-submit:disabled {
+    color: #b2dffc;
+    cursor: default;
+}
+/* --- Auth Screen Styles --- */
+.auth-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #fafafa;
+}
+
+.auth-box {
+    background: white;
+    border: 1px solid #dbdbdb;
+    padding: 40px;
+    width: 350px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.auth-toggle-box {
+    background: white;
+    border: 1px solid #dbdbdb;
+    padding: 20px;
+    width: 350px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.toggle-link {
+    color: #0095f6;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.auth-form .modal-input {
+    background: #fafafa;
+    font-size: 12px;
+}
+body.dark-mode {
+    background: #121212;
+    color: white;
+}
+body.dark-mode .navbar {
+    background: #000;
+    border-bottom: 1px solid #333;
+}
+body.dark-mode .post, 
+body.dark-mode .profile-header {
+    background: #181818;
+}

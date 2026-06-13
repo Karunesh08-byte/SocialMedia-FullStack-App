@@ -1,0 +1,26 @@
+[
+    {
+        "user_id": "u_1781353541",
+        "username": "Karunesh_08",
+        "password": "$2y$10$DS\/KfsB3RjM\/8TWTQViXJ.tKNiShNifhERgT5gWWAzNcxsBr84BLG",
+        "joined_at": "2026-06-13 14:25:41"
+    },
+    {
+        "user_id": "u_1781355171",
+        "username": "coding_journey",
+        "password": "$2y$10$St3xmK2dyFaoR67UbkRkWOl4Ybxs5W5TapXx8CqYBcm.Tj3DwxvTO",
+        "joined_at": "2026-06-13 14:52:51"
+    },
+    {
+        "user_id": "u_1781355224",
+        "username": "tech_insider",
+        "password": "$2y$10$KrtaRL9.qr6Dft7V9E0zROvDcYVj.\/pKEbzLC5lX8B10BfPDAzh96",
+        "joined_at": "2026-06-13 14:53:45"
+    },
+    {
+        "user_id": "u_1781356864",
+        "username": "Stack.alpha",
+        "password": "$2y$10$SC4JAc2vIVQT\/XZyVSUHI.fiyO1jUkD4jAAm5.tadyegkQNLAdEQG",
+        "joined_at": "2026-06-13 15:21:04"
+    }
+]
